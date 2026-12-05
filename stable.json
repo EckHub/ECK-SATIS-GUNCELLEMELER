@@ -1,14 +1,14 @@
 
 {
-  "version": "1.5.0",
-  "downloadUrl": "https://github.com/EckHub/ECK-SATIS-GUNCELLEMELER/releases/download/v1.5.0/ECK-SATIS-v1.5.0-Setup-UNSIGNED.exe",
-  "sha256": "23B400730F9B9B2E7AE09D0A3399A4C347A54764599CCB5B047A40A8918D1C4B",
+  "version": "1.5.1",
+  "downloadUrl": "https://github.com/EckHub/ECK-SATIS-GUNCELLEMELER/releases/download/v1.5.1/ECK-SATIS-v1.5.1-Setup-UNSIGNED.exe",
+  "sha256": "C7AD0A0A3FA837FFB7FDAF07F55684F05E46A81D8957D4C4C9EE5B1349351892",
   "mandatory": false,
   "releaseNotes": [
-    "Uzaktan raporlama sistemi eklendi.",
-    "ECKHUB İşletme Paneli entegrasyonu sağlandı.",
-    "Günlük satış ve kârlılık raporlarını internet üzerinden görüntüleme desteği eklendi.",
-    "Manuel ve otomatik raporlama altyapısı eklendi.",
-    "Güvenlik ve bağlantı altyapısı geliştirildi."
+    "İşletme paneli hesabı oluşturma sorunu giderildi.",
+    "Uzaktan raporlama etkinleştirme mekanizması iyileştirildi.",
+    "Hata mesajları iyileştirildi.",
+    "Veritabanı şema göstergesi düzeltildi.",
+    "Son yedekleme tarihi göstergesi düzeltildi."
   ]
 }
