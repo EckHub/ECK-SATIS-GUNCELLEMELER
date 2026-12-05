@@ -1,13 +1,14 @@
+
 {
-  "version": "1.4.0",
-  "downloadUrl": "https://github.com/EckHub/ECK-SATIS-GUNCELLEMELER/releases/download/v1.4.0/ECK-SATIS-v1.4.0-Setup-UNSIGNED.exe",
-  "sha256": "C70D9A2142A2D2F2B28C0BE4FA0F87EE2B05C817EF75073F20724C1D6079E124",
-  "mandatory": true,
+  "version": "1.5.0",
+  "downloadUrl": "https://github.com/EckHub/ECK-SATIS-GUNCELLEMELER/releases/download/v1.5.0/ECK-SATIS-v1.5.0-Setup-UNSIGNED.exe",
+  "sha256": "23B400730F9B9B2E7AE09D0A3399A4C347A54764599CCB5B047A40A8918D1C4B",
+  "mandatory": false,
   "releaseNotes": [
-    "Yönetici işlemleri için güvenli şifre oluşturma, değiştirme ve kurtarma desteği eklendi.",
-    "Lisans doğrulama ve cihaz yetkisi değişikliklerinin uygulamaya yansıması iyileştirildi.",
-    "Güncelleme ve önceki sürüm verileriyle uyumluluk altyapısı güçlendirildi.",
-    "Reklam bilgilendirme bağlantısından ECKHUB web sitesine güvenli erişim eklendi.",
-    "Genel kararlılık ve kullanıcı deneyimi iyileştirmeleri yapıldı."
+    "Uzaktan raporlama sistemi eklendi.",
+    "ECKHUB İşletme Paneli entegrasyonu sağlandı.",
+    "Günlük satış ve kârlılık raporlarını internet üzerinden görüntüleme desteği eklendi.",
+    "Manuel ve otomatik raporlama altyapısı eklendi.",
+    "Güvenlik ve bağlantı altyapısı geliştirildi."
   ]
 }
